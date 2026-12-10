@@ -1,0 +1,10 @@
+# Waste-sorting dataset (AutoEco robotic arm)
+# Source: Roboflow "waste annotation" / waste-sorting, dataset version v8, exported as YOLOv8
+# Paths are relative to this file, so the folder can be moved anywhere.
+
+train: train/images
+val: valid/images
+test: test/images
+
+nc: 3
+names: ['metal', 'paper', 'plastic']
